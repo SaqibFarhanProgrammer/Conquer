@@ -32,7 +32,7 @@ function About() {
 
         {/* CTA Button */}
         <a
-          href="#contact"
+          href="/contact"
           className="mt-12 md:mt-16 inline-flex items-center gap-2 px-6 py-2.5 bg-white text-black font-['Inter'] text-xs tracking-wide rounded-full hover:bg-white/90 transition-all duration-300 hover:scale-105 active:scale-95 group"
         >
           Work With Us

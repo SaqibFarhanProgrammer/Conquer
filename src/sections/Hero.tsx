@@ -34,7 +34,7 @@ function Hero() {
           
           {/* Primary Button */}
           <a 
-            href="#contact"
+            href="/contact"
             className="inline-flex items-center justify-center px-8 py-3 bg-white text-black font-['Inter'] text-sm tracking-wide rounded-full hover:bg-white/90 transition-all duration-300 hover:scale-105 active:scale-95"
           >
             Start a Project
@@ -42,7 +42,7 @@ function Hero() {
 
           {/* Secondary Button */}
           <a 
-            href="#work"
+            href="/work"
             className="inline-flex items-center justify-center px-8 py-3 bg-transparent text-white font-['Inter'] text-sm tracking-wide rounded-full border border-white/20 hover:bg-white/10 transition-all duration-300"
           >
             Explore Work

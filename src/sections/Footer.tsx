@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link'
 
 const services = [
   'Web Development',
@@ -12,12 +13,12 @@ const services = [
 ]
 
 const quickLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Portfolio', href: '#work' },
-  { label: 'Our Policy', href: '#policy' },
-  { label: 'Contact Us', href: '#contact' },
-  { label: 'Request a Quote', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Portfolio', href: '/work' },
+  { label: 'Our Policy', href: '/policy' },
+  { label: 'Contact Us', href: '/contact' },
+  { label: 'Request a Quote', href: '/contact' },
 ]
 
 const weDo = [
@@ -42,9 +43,9 @@ function Footer() {
           
           {/* Brand Column */}
           <div className="lg:col-span-4">
-            <a href="#home" className="font-['c'] text-white text-2xl tracking-tight block mb-4">
+            <Link href="/" className="font-['c'] text-white text-2xl tracking-tight block mb-4">
               Conquer
-            </a>
+            </Link>
             <p className="font-['Inter-regular'] text-white/40 text-sm leading-relaxed max-w-xs">
               Full-service digital agency. We build brands, run campaigns, create content, and develop products — everything your business needs, under one roof.
             </p>
@@ -74,12 +75,12 @@ function Footer() {
             <ul className="space-y-3">
               {quickLinks.map((link, i) => (
                 <li key={i}>
-                  <a 
+                  <Link 
                     href={link.href}
                     className="font-['Inter-regular'] text-white/40 text-sm hover:text-white/70 transition-colors duration-300"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
